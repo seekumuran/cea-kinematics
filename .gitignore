@@ -1,0 +1,46 @@
+# Build trees and CMake output (this project is built from a CloudCaisson checkout)
+/build/
+/build-*/
+/out/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+.cache/
+
+# Compiled artifacts. NOTE: *.obj is intentionally NOT ignored: hardware/simulation/ ships OBJ meshes.
+*.o
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.pdb
+
+# Python / Node / UI
+__pycache__/
+*.py[cod]
+node_modules/
+software/ui/dist/
+software/ui/coverage/
+*.tsbuildinfo
+
+# Local data, packages, diagnostics, secrets
+*.zip
+*.sha256
+*.log
+timeline*.txt
+.env
+.env.*
+*.pem
+*.key
+*.hex
+cea-geometry/
+recordings/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

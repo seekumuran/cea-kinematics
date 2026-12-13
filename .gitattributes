@@ -1,0 +1,12 @@
+* text=auto
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.mp4 binary
+*.stl binary
+*.cear binary
+# The release manifest and scripts must hash identically on every platform
+*.sh text eol=lf
+*.py text eol=lf
+*.mjs text eol=lf
+*.patch text eol=lf
