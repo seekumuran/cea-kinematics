@@ -3,8 +3,7 @@
 Copyright (c) 2026 Kumaran (GitHub: seekumuran). **All Rights Reserved.**
 
 This notice applies to the photographs in `documentation/photographs/` and the video in `documentation/videos/`.
-The simulation models in `simulation/` have their own notice (`simulation/cea_kinematics/LICENSE.md`), also All Rights
-Reserved.
+The simulation models in `simulation/` are **not** covered by this notice; they are CC0 1.0 (`simulation/cea_kinematics/LICENSE.md`).
 
 No permission is granted to copy, reproduce, redistribute, modify, or create derivative works from this material, except
 what the GitHub Terms of Service allow for viewing and forking public repositories on GitHub. The Apache License 2.0 that

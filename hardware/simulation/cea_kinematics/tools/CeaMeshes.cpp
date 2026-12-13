@@ -1,4 +1,4 @@
-// cea_meshgen: CEA Kinematics assets (OBJ, deterministic; All Rights Reserved, (c) 2026 Kumaran; see LICENSE.md). Ported from the Old-McDonald mesh
+// cea_meshgen: CEA Kinematics assets (OBJ, CC0, deterministic). Ported from the Old-McDonald mesh
 // generator (OldMcDonald/tools, read-only source) with the merged meshes split into the single parts
 // the piece-by-piece build places one at a time:
 //   rover_gearmotor.obj        one drive gearmotor (origin on the axle at the rover centre line, axis +Z)

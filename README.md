@@ -116,7 +116,7 @@ and drone made with the OGEN engine: generator and assembly sources and 80 OBJ m
 > These are **generic simulation models**. They are **not** measured mechanical CAD, manufacturing drawings or validated
 > engineering designs. They were styled after the photographs; no dimension was measured on the prototypes.
 
-Created by Kumaran. **All Rights Reserved**; see [Licensing](#licensing).
+Created by Kumaran. **CC0 1.0** (public domain dedication, as declared in the files); see [Licensing](#licensing).
 
 ## Hardware and software status
 
@@ -182,12 +182,12 @@ cea-kinematics/
 │   ├── scripts/                         launch, package, smoke-install, uninstall, diagnostics
 │   ├── docs/, assets/                   design and deployment docs, Studio screenshots
 │   └── RELEASE_NOTES.md
-└── hardware/                            All Rights Reserved (not Apache-2.0)
+└── hardware/                            photos/video: All Rights Reserved; simulation models: CC0 (not Apache-2.0)
     ├── README.md, LICENSE.md
     ├── documentation/
     │   ├── photographs/                 hero photo + components/ (17 photos) + captions
     │   └── videos/                      5.7 s rover bench video
-    └── simulation/cea_kinematics/       OGEN procedural models (sources + 80 OBJ meshes)
+    └── simulation/cea_kinematics/       OGEN procedural models (sources + 80 OBJ meshes, CC0)
 ```
 
 ## Licensing
@@ -197,7 +197,7 @@ cea-kinematics/
 | Software (`software/`) | **Apache License 2.0**: [`LICENSE`](LICENSE), [`NOTICE`](NOTICE) |
 | Prototype photographs | **All Rights Reserved** |
 | Prototype bench video | **All Rights Reserved** |
-| OGEN procedural simulation models (`hardware/simulation/`) | **All Rights Reserved**, creator Kumaran. Not CC0, not Apache-2.0 |
+| OGEN procedural simulation models (`hardware/simulation/`) | **CC0 1.0**, creator Kumaran (as declared inside the files). Not Apache-2.0 |
 | Third-party dependencies | Their own licences: [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) |
 
 The Apache-2.0 licence does **not** extend to anything under `hardware/`. Full layout and the boundaries between

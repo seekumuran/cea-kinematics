@@ -42,6 +42,6 @@ measurement from them is used. The simulation models below are visual and kinema
 | :--- | :--- | :--- |
 | [`documentation/photographs/`](documentation/photographs/) | A hero photograph and 17 component photographs with captions | All Rights Reserved |
 | [`documentation/videos/rover-bench-video.mp4`](documentation/videos/rover-bench-video.mp4) | 5.7 s bench video of the rover prototype (1.3 MB) | All Rights Reserved |
-| [`simulation/cea_kinematics/`](simulation/cea_kinematics/) | Procedural OGEN models of the rover and drone: generic simulation models, not CAD | All Rights Reserved |
+| [`simulation/cea_kinematics/`](simulation/cea_kinematics/) | Procedural OGEN models of the rover and drone: generic simulation models, not CAD | CC0 1.0 (creator: Kumaran) |
 
 Licensing details: [`../LICENSING.md`](../LICENSING.md).

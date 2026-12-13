@@ -12,7 +12,7 @@ is built or run, and remain under their own licences. Versions are the ones pinn
 | [Three.js](https://threejs.org/) | 0.170.0 | MIT | Studio 3D viewport, bundled |
 | [uPlot](https://github.com/leeoniya/uPlot) | 1.6.32 | MIT | Studio plots, bundled |
 | [FlexLayout](https://github.com/caldera/FlexLayout) (`flexlayout-react`) | 0.8.19 | ISC | Studio docking layout, bundled |
-| [OGEN (open-geometry-engine)](https://github.com/seekumuran/open-geometry-engine) | 1.1.0 | MIT | Optional external geometry engine and the source of the STL/CAD test fixtures; the simulation models in `hardware/simulation/` are made with it but remain All Rights Reserved (see `LICENSING.md`) |
+| [OGEN (open-geometry-engine)](https://github.com/seekumuran/open-geometry-engine) | 1.1.0 | MIT | Optional external geometry engine and the source of the STL/CAD test fixtures; the simulation models in `hardware/simulation/` are made with it but are CC0, created by Kumaran (see `LICENSING.md`) |
 
 Development-only tools (TypeScript, Vite, Vitest, Testing Library, jsdom) are used to build and test the UI and are not
 distributed in the packaged release. Exact transitive dependency versions are in `software/ui/package-lock.json`.

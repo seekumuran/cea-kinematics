@@ -1,15 +1,13 @@
 # Licence of the OGEN procedural simulation assets
 
-Copyright (c) 2026 Kumaran (GitHub: seekumuran), creator. **All Rights Reserved.**
+Creator: **Kumaran** (GitHub: seekumuran). Original procedural models created with the creator's OGEN 3D engine.
 
-This notice applies to everything in this directory: the C++ generator and assembly sources (`src/`, `tools/`) and the
-OBJ meshes (`assets/`). These are original procedural models created with the owner's OGEN 3D engine.
+Released under **CC0 1.0 Universal (Public Domain Dedication)**: <https://creativecommons.org/publicdomain/zero/1.0/>.
+This matches the declaration inside the files themselves: every OBJ mesh carries a "(CC0)" header line written by the OGEN
+mesh writer, and `tools/CeaMeshes.cpp` states "OBJ, CC0, deterministic". Those declarations are published unchanged.
 
-No permission is granted to copy, reproduce, redistribute, modify, or create derivative works from this material, except
-what the GitHub Terms of Service allow for viewing and forking public repositories on GitHub.
-
-* **Not CC0.** Earlier copies of these meshes carried a "CC0" label written by the OGEN mesh writer. It does not apply to
-  the files published here; see `PROVENANCE.md`.
-* **Not Apache-2.0.** The Apache License 2.0 that covers `../../../software/` does not apply to this directory.
-* The OGEN engine itself (a separate project, MIT) and the OGEN headers these sources include are not part of this
-  repository and keep their own licence.
+* CC0 applies to this directory only (`src/`, `tools/`, `assets/`).
+* It does **not** apply to the prototype photographs and video under `../../documentation/` (All Rights Reserved), nor to
+  `../../../software/` (Apache-2.0).
+* The OGEN engine and the OGEN headers these sources include are a separate project (MIT) and are not part of this repository.
+* Credit to the creator is requested as a courtesy; CC0 does not require it.

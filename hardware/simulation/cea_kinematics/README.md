@@ -34,5 +34,5 @@ These sources need the OGEN SDK and its `Ogen/...` headers and `MeshKit.h` (sepa
 
 ## Licence
 
-**All Rights Reserved**, creator Kumaran (GitHub: seekumuran): see [`LICENSE.md`](LICENSE.md). Not CC0, not Apache-2.0.
+**CC0 1.0** (public domain dedication), creator Kumaran (GitHub: seekumuran): see [`LICENSE.md`](LICENSE.md). Not Apache-2.0.
 Changes from the source files: [`PROVENANCE.md`](PROVENANCE.md).
